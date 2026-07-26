@@ -1,0 +1,72 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+
+
+# =========================
+# Python Tooling
+# =========================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+
+# =========================
+# SQLite Database
+# =========================
+data/*
+!data/.gitkeep
+
+*.db
+*.db-shm
+*.db-wal
+
+
+# =========================
+# Bank Statements
+# =========================
+statements/*
+!statements/.gitkeep
+
+
+# =========================
+# Generated Excel Exports
+# =========================
+exports/*
+!exports/.gitkeep
+
+
+# =========================
+# Editors / IDEs
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
