@@ -1,12 +1,8 @@
 from datetime import date, datetime
 from decimal import Decimal
 
-from remark.database.db import Base, engine, SessionLocal
+from remark.database.db import init_database, SessionLocal
 from remark.database.models import Transaction, Statement
-
-
-def init_database():
-    Base.metadata.create_all(engine)
 
 
 def main():
