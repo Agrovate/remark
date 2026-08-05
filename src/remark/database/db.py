@@ -12,9 +12,7 @@ class Base(DeclarativeBase):
 engine = create_engine(DATABASE_URL)
 
 
-SessionLocal = sessionmaker(
-    bind=engine,
-)
+SessionLocal = sessionmaker(bind=engine)
 
 def init_database():
     Base.metadata.create_all(engine)
